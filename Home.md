@@ -17,7 +17,7 @@ Example:
 
 Example:
 
-`mainGun.configs({}); //EPlease go to configs page for more detail`
+`mainGun.configs({}); //Please go to configs page for more detail`
 
 ===
 
