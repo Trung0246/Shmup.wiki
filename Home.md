@@ -26,11 +26,11 @@ Example:
     * Parameter:
          1. _actionLabel_ --- \[string\] --- (Set name of current action)
          2. _isFire_ --- \[boolean\] --- (**true** if action is main fire, **false** actionRef)
-         3. _actionData_ --- \[object\] --- (Set action object)
+         3. _actionData_ --- \[array\] --- (Set action method array)
 
 Example:
 
-`mainGun.actions("main", true, {}); //Please go to actions page for more detail`
+`mainGun.actions("main", true, []); //Please go to actions page for more detail`
 
 ===
 
@@ -53,4 +53,4 @@ Example:
         mainGun.update();
         requestAnimationFrame(gameLoop);
     }
-    requestAnimationFrame(gameLoop);
+    gameLoop();
