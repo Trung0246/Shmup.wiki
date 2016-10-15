@@ -17,7 +17,7 @@ Example:
 
 Example:
 
-`mainGun.configs({}); //Empty object for example, please go to configs page for more detail`
+`mainGun.configs({}); //EPlease go to configs page for more detail`
 
 ===
 
@@ -30,7 +30,7 @@ Example:
 
 Example:
 
-`mainGun.actions("main", true, {}); //Empty object for example, please go to actions page for more detail`
+`mainGun.actions("main", true, {}); //Please go to actions page for more detail`
 
 ===
 
@@ -54,5 +54,3 @@ Example:
         requestAnimationFrame(gameLoop);
     }
     requestAnimationFrame(gameLoop);
-
-## Methods
