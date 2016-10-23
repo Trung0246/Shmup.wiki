@@ -127,8 +127,8 @@ Vanish (Kill) bullet
 Example:
 
     {
-      func: "wait", //Define wait bullet
-      type: "first", //Define wait type {first|last|all|random|current}, except current only on actionRef
+      func: "vanish", //Define vanish
+      type: "first", //Define vanish type {first|last|all|random|current}, except current only on actionRef
       times: 3, //Amount of bullet kill based on type
     }
 
