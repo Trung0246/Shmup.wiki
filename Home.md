@@ -1,7 +1,7 @@
 # Welcome to the Shmup wiki!
 
 
-## Main root:
+## Main constructor:
 * Shmup
  * Type: _Constructor_
  * Parameter: _name_ --- \[string\] --- (Set new constructor _name_)
