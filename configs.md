@@ -14,6 +14,7 @@ Keys:
       target: function() { //Aim target (Example: player's location)
         return [x, y];
       },
+      angleType: "degree", //define angle type use for direction, default degree {degree, radian}
       //Projectile group
       shot: {
         //Define new projectile
