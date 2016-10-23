@@ -2,7 +2,7 @@
 
 Example:
 
-    mainGun.actions("main", true, []);
+    mainGun.actions("main", true, []); //Must be defined before fire and after configs
 
 Parameter:
 
