@@ -30,7 +30,7 @@ Example:
       actions: [ //Array of commands, much like actionData
         {
           func: "func" //Function methods
-          callback: function: {
+          callback: function() {
             console.log(test);
             test ++;
           },
