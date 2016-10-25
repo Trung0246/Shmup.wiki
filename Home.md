@@ -36,7 +36,7 @@ Example:
 
 * [fire](fire)
     * Fire !!!
-    * Parameter: _actionLabel_ --- \[String\] --- (Determite action label)
+    * Parameter: _actionLabel_ --- \[string\] --- (Determite action label)
 
 Example:
 
