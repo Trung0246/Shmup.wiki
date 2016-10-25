@@ -71,7 +71,7 @@ Example:
 
     {
       func: "func",
-      callback: { //Callback function
+      callback: function() { //Callback function
         alert("Hello world !!");
       },
     }
