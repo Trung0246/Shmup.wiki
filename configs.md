@@ -35,6 +35,12 @@ Keys:
             */
             return "string here";
           },
+          vanish: function(actionLabel, mainActionLabel, actionData, tempCommands, tempActionCommands, tempBullet) {
+            //How to kill bullet, use tempBullet to get bullet data
+          },
+          count: function(bulletCount) {
+            //Get total bullet of this type on screen
+          },
         },
       },
     }
