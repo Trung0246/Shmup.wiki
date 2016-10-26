@@ -2,6 +2,8 @@
 
 Define method command in actionData of [actions](actions) commands
 
+You can replace all key below with function to return value EXCEPT "func" and "label"
+
 Example:
 
     mainGun.actions("main", true, [
@@ -104,6 +106,7 @@ Example:
       direction: { //direction group, once defined, end position MUST NOT DEFINE !!
         value: 90, //define angle, maybe radian or degree based on angleType in configs
         type: "absolute", //define direction type, go to goo.gl/1NQnyP for details, and "relative" type can only be defined in action reference
+        base: 180, //Use only with "sequence", angle start from this base value
       },
       speed: { //speed group
         horizontal: { //horizontal speed
